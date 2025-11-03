@@ -1,5 +1,10 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=noetovar5.Displaying-Date-and-Time"/>
 # Displaying-Date-and-Time
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,html,css,java" />
+  </a>
+</p>
 Displaying Date and Time in HTML Landing Page
 Displaying Date and Time in HTML Landing Page
 
